@@ -1,4 +1,4 @@
-Файлы к руководству по достижению **«Некромант» (45/46, 97,8%)** в Atomic Heart:
+Файлы к руководству по достижению **«Некромант» (45/46)** в Atomic Heart:
 
 - `4.sav.zip` — готовое сохранение 45/46 (1 труп до достижения, Яблочково)
 - `NecromancerAnimalFix_Standalone.zip` — C++-фикс без UE4SS (`dwmapi.dll` + `NecromancerAnimalFix/main.dll`), исходники внутри `src/`
